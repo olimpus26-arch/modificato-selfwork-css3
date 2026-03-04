@@ -1,0 +1,135 @@
+/* font dei testi */
+*{
+    font-family: quicksand;
+    color: yellow
+}
+/* font del titolo */
+h1{
+    font-family: orbitron;
+    color:darkblue
+}
+/* stile header */
+body{
+    padding: 0px;
+    margin: 0px 0px;
+}
+header{
+    background-color: rgb(39, 38, 38);
+    height: 15vh;
+    margin: 0px 0px;
+
+}
+nav{
+    display: flex;
+    justify-content: end;
+}
+ul{
+    font-size: 20px;
+    list-style-type: none;
+    margin: 0px 20px 20px;
+}
+a{
+    text-decoration: none;
+    margin: 0px 10px 20px;
+}
+a:hover{
+color: blueviolet;
+border-bottom: solid 2px blueviolet;
+}
+.titolo{
+    background-image: url(media/immagine\ blog.PNG);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 40vh;
+}
+
+.join{
+    border-radius: 10px;
+    margin: 10px;
+    font-size: 20px;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 90px;
+    color: blue;
+    text-shadow:  1px 1px 2px black;
+
+}
+/* stile main */
+
+
+main{
+    height: 70vh;
+    background-image: -webkit-linear-gradient(rgb(53, 53, 50), rgb(30, 11, 138));
+    display: flex;
+}
+.articoli{
+    display: flex;
+}
+article{
+    width: 40%;
+    border: solid 3px black;
+    margin: 0px 2px 2px;
+}
+aside{
+    width: 60%;
+    display: flex;
+    background-color: yellow;
+    flex-direction: column;
+    justify-content: center;
+}
+.laterale{
+    color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+}
+.imgArt{
+    width: 300px;
+}
+button{
+    background-color: black;
+
+}
+button:hover{
+    background-color: yellow;
+    color: black;
+    cursor: pointer;
+}
+footer{
+    height: 16vh;
+    background-color: rgb(39, 38, 38);
+    display: flex;
+}
+.tornasu{
+    background-color: grey;
+    height: 10vh;
+    position: fixed;
+    bottom: 0px;
+    right: 0px;
+    margin: 1px;
+    
+}
+.tornasu:hover{
+    transform: scale(1.1);
+}
+
+@media screen and (max-width:600px) {
+
+    .header{width:100%;}
+
+    .logo{
+        width: 20px;
+        height: 20px;
+        display: flex;
+    }
+
+    .articoli{
+       display: block;
+    }
+    
+}
